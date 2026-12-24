@@ -27,4 +27,4 @@ All checkboxes and callouts at a glance — dark and light mode:
 
 ## Author
 
-[Luko Karavan](https://www.lukokaravan.com/) · [Short stories in English](https://antihistor.substack.com)
+[Luko Karavan](https://www.lukokaravan.cz/) · [Short stories (in Czech)](https://lukokaravan.substack.com)
